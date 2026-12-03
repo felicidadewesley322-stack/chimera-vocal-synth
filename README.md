@@ -1,4 +1,4 @@
-# CHIMERA
+# CHIMERA abóbora faz melão e melão faz melancia
 
 A physical-modeling voice synthesizer in the browser. Every sound comes from a simulated
 airway (lungs, vocal folds or syrinx, a branched vocal tract, lips, nose), not from samples.
